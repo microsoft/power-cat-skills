@@ -1551,3 +1551,24 @@ Object.assign(INVOCATION_EXAMPLES, {
     "note": "Requires a compatible installed host and plugin. The repository documents this skill-name mention, not a slash token. Needs Node.js 22.18+ and approved npm access; does not deploy apps."
   }
 });
+
+// Approved 30 Nov 2026 additions, pinned to power-cat-skills 949190ea.
+Object.assign(INVOCATION_EXAMPLES, {
+  "skill-264": {
+    "source": "https://github.com/microsoft/power-cat-skills/tree/main/Power%20Platform%20Migration%20Factory/powercat-nintex-form-to-codeapps",
+    "skillName": "nintex-to-codeapps",
+    "userInvocable": true,
+    "natural": {
+      "text": "Migrate this Nintex form export to a Power Apps Code App that uses its existing SharePoint list.",
+      "provenance": "Illustrative intent",
+      "url": "https://github.com/microsoft/power-cat-skills/blob/949190ea25da78b3e198dab4d0f5226c92eab39f/Power%20Platform%20Migration%20Factory/powercat-nintex-form-to-codeapps/SKILL.md#L3"
+    },
+    "direct": {
+      "text": "Use nintex-to-codeapps to migrate this Nintex form export to a Power Apps Code App that uses its existing SharePoint list.",
+      "kind": "mention",
+      "provenance": "Illustrative intent",
+      "url": "https://github.com/microsoft/power-cat-skills/blob/949190ea25da78b3e198dab4d0f5226c92eab39f/Power%20Platform%20Migration%20Factory/powercat-nintex-form-to-codeapps/SKILL.md#L2"
+    },
+    "note": "Requires a compatible installed host and plugin. Illustrative skill-name mention, not documented slash syntax. The skill's name (nintex-to-codeapps) differs from its folder. Needs the code-apps plugin, Node.js and npm; reuses the existing SharePoint lists."
+  }
+});
