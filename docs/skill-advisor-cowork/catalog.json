@@ -1,8 +1,8 @@
 {
  "meta": {
   "schemaVersion": 1,
-  "catalogRefreshedOn": "23 Nov 2026",
-  "itemCount": 244,
+  "catalogRefreshedOn": "30 Nov 2026",
+  "itemCount": 245,
   "personas": [
    "Developer or maker",
    "Architect",
@@ -22,7 +22,7 @@
    "MCP & Tooling"
   ],
   "portal": "https://microsoft.github.io/power-cat-skills/skill-advisor/",
-  "contentSha256": "62438cbf04f63cc197ff04a8a19d6c74e7f9780b081340e5e84f54cabee05316"
+  "contentSha256": "380bc97c61fe70c84c81bea6e7f73dd32568ae2310a353a430b5914f8998b3b1"
  },
  "items": [
   {
@@ -7556,6 +7556,37 @@
    "source": "https://github.com/microsoft/power-cat-skills/tree/main/plugins/powercat-template/skills/powercat-template",
    "verified": "23 Nov 2026",
    "portalUrl": "https://microsoft.github.io/power-cat-skills/skill-advisor/#skill--skill-263"
+  },
+  {
+   "id": "skill-264",
+   "name": "nintex-to-codeapps",
+   "displayName": "Nintex Form To Code Apps",
+   "description": "Migrate one or more Nintex Forms for SharePoint to a Power Apps Code App on the existing SharePoint lists.",
+   "purpose": "Migrate",
+   "tier": "skill",
+   "products": [
+    "Modernization",
+    "Power CAT"
+   ],
+   "personas": [
+    "Developer or maker"
+   ],
+   "status": "Release status not established",
+   "maturity": "Unspecified",
+   "publisher": "Microsoft",
+   "license": "MIT licensed",
+   "marketplace": "Power CAT Skills",
+   "whereItRuns": "Agent Skill: runs in a coding-agent host that has the plugin installed (for example GitHub Copilot CLI). This Cowork plugin recommends it; it does not run it.",
+   "install": {
+    "command": "/plugin install Power%20Platform%20Migration%20Factory@power-cat-skills",
+    "note": "Then start a new session so the skill is discovered."
+   },
+   "examplePrompt": "Use nintex-to-codeapps: Migrate one or more Nintex Forms for SharePoint to a Power Apps Code App on the existing SharePoint lists.",
+   "prerequisites": [],
+   "access": null,
+   "source": "https://github.com/microsoft/power-cat-skills/tree/main/Power%20Platform%20Migration%20Factory/powercat-nintex-form-to-codeapps",
+   "verified": "30 Nov 2026",
+   "portalUrl": "https://microsoft.github.io/power-cat-skills/skill-advisor/#skill--skill-264"
   }
  ],
  "mcpServers": [
