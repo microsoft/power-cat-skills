@@ -14,6 +14,8 @@ Open the [self-contained Power Platform QA Studio demo](https://microsoft.github
 
 Includes 25 sample assets, 103 illustrative findings, interactive viewers, and browser-local autosave. Live agents, Re-run, auto-fix execution, Pipelines integration, and email are not connected. Sample findings are curated examples, not analysis results for files supplied through **New**.
 
+To run QA Studio with live agents in your own environment, import the managed solution in [Common/QA Studio](Common/QA%20Studio/README.md) (Preview). The [QA Studio product page](https://microsoft.github.io/power-cat-skills/qa-studio/) has an overview, screenshots and a quick start.
+
 ## Plugins & Skills
 
 ### `powercat-adoption` — Adoption
