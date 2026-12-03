@@ -8,7 +8,7 @@ A plugin marketplace for **Microsoft Scout** and **GitHub Copilot CLI** that pro
 
 Explore the [Power Platform Skills Advisor](docs/skill-advisor/README.md) for a quick-reference map of published skills, CoE team-based mapping, global filters, and guidance for day-to-day use.
 
-## QA Studio demo
+## Power Platform QA Studio demo
 
 Open the [self-contained Power Platform QA Studio demo](https://microsoft.github.io/power-cat-skills/PowerCAT-QAStudio-Demo.html) and choose **Explore demo**. No installation or Power Platform connection is required; the HTML file also works offline.
 
