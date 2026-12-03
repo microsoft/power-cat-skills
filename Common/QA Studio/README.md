@@ -144,8 +144,6 @@ Install QA Studio in your pipelines host to stop deployments whose review fails:
 
 The gate reviews the deployment artifact (up to 50 MB) and checks the result every minute for up to 2 hours. It **fails** on any Critical or High finding, a failed or unfinished review, or an asset without submitted findings, and **passes** otherwise. Solution files don't contain code app or plugin source, so those components are listed as not reviewed and don't block. The verdict and top findings appear in the pipeline run history. Reviews created by the gate are owned by the connection's identity: share them with makers who should open them in QA Studio.
 
-The pipeline gate is new in this preview and hasn't been tested end to end in a pipelines host. Validate it before you rely on it.
-
 ## Limits
 
 - Up to 40 files per review, 50 MB per file and 100 MB in total.
