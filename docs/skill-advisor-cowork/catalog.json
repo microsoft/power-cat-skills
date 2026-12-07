@@ -1,7 +1,7 @@
 {
  "meta": {
   "schemaVersion": 1,
-  "catalogRefreshedOn": "30 Nov 2026",
+  "catalogRefreshedOn": "7 Dec 2026",
   "itemCount": 245,
   "personas": [
    "Developer or maker",
@@ -22,7 +22,7 @@
    "MCP & Tooling"
   ],
   "portal": "https://microsoft.github.io/power-cat-skills/skill-advisor/",
-  "contentSha256": "380bc97c61fe70c84c81bea6e7f73dd32568ae2310a353a430b5914f8998b3b1"
+  "contentSha256": "5e565f19e5c0f5fcdf23fcc2f29c138c197c9b1d1d63cc9eddd080a45ca7e44b"
  },
  "items": [
   {
@@ -2629,7 +2629,7 @@
    "id": "skill-59",
    "name": "manage-flows",
    "displayName": "Manage Flows",
-   "description": "Publish, disable, copy, inventory, test, and batch operations.",
+   "description": "Publish, disable, copy, delete, edit, inventory, test, and batch operations.",
    "purpose": "Operate",
    "tier": "skill",
    "products": [
@@ -2649,7 +2649,7 @@
     "command": "/plugin install power-automate@power-platform-skills",
     "note": "Then start a new session so the skill is discovered."
    },
-   "examplePrompt": "Use manage-flows: Publish, disable, copy, inventory, test, and batch operations.",
+   "examplePrompt": "Use manage-flows: Publish, disable, copy, delete, edit, inventory, test, and batch operations.",
    "prerequisites": [],
    "access": null,
    "source": "https://github.com/microsoft/power-platform-skills/tree/main/plugins/power-automate/skills/manage-flows",
