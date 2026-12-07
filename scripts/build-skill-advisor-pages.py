@@ -34,7 +34,7 @@ import zlib
 
 DEFAULT_URL = "https://microsoft.github.io/power-cat-skills/skill-advisor/"
 OUTPUT = Path(__file__).resolve().parent.parent / "docs" / "skill-advisor"
-INDEX_SHA256 = "ed9e97bca395e5a07cbabe98ef6a06b25a6bef51164f293057d43cc2d4649af3"
+INDEX_SHA256 = "411fe18ef443de253bd8e2d06cf5f6b804ec6bdd4d67c7c099fe309dca0a1ed4"
 DOWNLOAD_NAMES = (
     "agent-skills cross-cutting dataverse governance mcp-tooling modernization "
     "power-apps power-automate power-cat power-pages"
