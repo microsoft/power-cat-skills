@@ -1,29 +1,52 @@
-# Flow Request Usage – deployment
+# Flow Request Usage
 
-`FlowRequestUsage_1_0_0_1_managed.zip` is the managed solution **Flow Request Usage** 1.0.0.1 (publisher **Power CAT**, prefix `pcat`). It contains one canvas app, *Flow Request Usage* (`pcat_flowrequestusage_097cb`).
+**See which Power Automate flows run more actions than their license allows, across every environment.**
 
-## Before importing
+![Flow Request Usage: totals at the top, and flows ranked by how far they went over their daily limit](Docs/images/overview.png)
 
-- The target environment has Dataverse.
-- Data policies allow these three connectors together (same data group, not blocked): **Power Platform for Admins V2**, **Office 365 Users**, **Power Automate Management**. If the environment is in an environment group, its connector policy must allow them too.
-- App users have Power Platform administrator rights, because the app reads tenant-wide usage and lists flows as an admin.
-- All three connectors are Standard, so users don't need a premium Power Apps license.
+Flow Request Usage is a Power Apps canvas app for Power Platform administrators. Choose a date range, select **Load**, and get every cloud flow in your tenant ranked by how far it went over its daily request limit. It also lists the flows that ran without the license they need.
 
-## Import
+## Why use it
 
-**Portal:** Power Apps → target environment → **Solutions** → **Import solution** → select the zip → **Next** → **Import**.
+- **Catch flows over their limit.** Each flow's busiest day compared with its daily limit, with how far over it went and on how many days.
+- **Spot license gaps.** Premium flows whose users have no premium license, and flows with no license at all.
+- **One list for the tenant.** Filter by environment, search by name or ID, or show only flagged flows.
+- **Names, not IDs.** Flow, owner and environment names.
+- **Any screen.** Desktop, tablet and phone layouts.
+- **Read-only and private.** Each admin signs in with their own account, and nothing is stored.
+- **No Managed Environments needed.**
 
-**CLI:**
+## What's in this package
 
-```
-pac auth create --environment <target environment ID or URL>
-pac solution import --path FlowRequestUsage_1_0_0_1_managed.zip
-```
+| File | What it is |
+|---|---|
+| `FlowRequestUsage_1_0_0_1_managed.zip` | Managed solution, for test and production environments |
+| `FlowRequestUsage_1_0_0_1.zip` | Unmanaged solution, if you'll change the app |
+| [`Docs/Flow-Request-Usage-Guide.pdf`](Docs/Flow-Request-Usage-Guide.pdf) | Administrator guide |
+| [`Docs/Flow-Request-Usage-Guide.md`](Docs/Flow-Request-Usage-Guide.md) | Administrator guide in Markdown |
 
-You don't need a deployment settings file, because the solution has no connection references or environment variables.
+## Quick start
 
-## After importing
+1. **Check the requirements below.**
+2. **Import** the managed solution: in Power Apps, select **Solutions** > **Import solution**.
+3. **Share** the Flow Request Usage app with the admins who'll use it.
+4. **Open the app**, allow its connections, choose dates and select **Load**.
 
-1. Share the app with the admins who will use it.
-2. On first launch, each user signs in to the three connectors with their own account.
+For detailed steps, see [Install the solution](Docs/Flow-Request-Usage-Guide.md#install-the-solution) in the guide.
 
+## Requirements
+
+- **Users:** Power Platform administrator or Global administrator role, assigned directly to each user, not through a group.
+- **Licenses:** any license that includes Power Apps, such as Microsoft 365 E3 or E5. No premium license is needed.
+- **Environment:** Dataverse, with data policies that allow Power Platform for Admins V2, Office 365 Users and Power Automate Management together.
+
+## Good to know
+
+- Loading can take several minutes in large tenants.
+- The **No license** total can be higher than the **License needed** number in the admin center. See [Known limitations](Docs/Flow-Request-Usage-Guide.md#known-limitations).
+
+## About
+
+Version 1.0.0.1 · Solution **Flow Request Usage** · Publisher **Power CAT** (prefix `pcat`)
+
+Flow Request Usage is provided as is, without warranty. Test it in a non-production environment before you roll it out.
