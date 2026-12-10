@@ -1,6 +1,6 @@
 # Flow Request Usage: administrator guide
 
-Version 1.0.0.1
+Version 1.0.0.2
 
 Flow Request Usage shows which Power Automate cloud flows run more actions than their license allows, and which flows run without the license they need. It covers every environment you administer, for any dates you choose.
 
@@ -49,12 +49,12 @@ Admins who don't manage every environment get partial names: environment names o
 
 ## Install the solution
 
-The package has two versions of the solution **Flow Request Usage** 1.0.0.1, with the same app:
+The package has two versions of the solution **Flow Request Usage** 1.0.0.2, with the same app:
 
 | File | Type | Use for |
 |---|---|---|
-| `FlowRequestUsage_1_0_0_1_managed.zip` | Managed | Test and production environments |
-| `FlowRequestUsage_1_0_0_1.zip` | Unmanaged | Environments where you'll change the app |
+| `FlowRequestUsage_1_0_0_2_managed.zip` | Managed | Test and production environments |
+| `FlowRequestUsage_1_0_0_2.zip` | Unmanaged | Environments where you'll change the app |
 
 Use the managed solution unless you plan to change the app. An environment that already has the solution as one type can't import the other.
 
@@ -69,7 +69,7 @@ Use the managed solution unless you plan to change the app. An environment that 
 
 ```
 pac auth create --environment <environment ID or URL>
-pac solution import --path FlowRequestUsage_1_0_0_1_managed.zip
+pac solution import --path FlowRequestUsage_1_0_0_2_managed.zip
 ```
 
 The solution has no connection references or environment variables, so you don't need a deployment settings file. Connections are created by each user on first launch.
@@ -191,6 +191,7 @@ Point to a message in the app to see its technical details.
 | A flow, owner or environment shows an ID, such as **Flow 1a2b3c4d** | The name wasn't found. The flow or user may be deleted, the environment may not be visible to you, or the lookup was limited. | Load again later, or search for the ID. |
 | **Showing the first 20,000 rows. Narrow the dates to see the rest.** | The dates cover more usage than one load can show. | Choose fewer days. |
 | **Load** isn't available | A date is missing, or the end date is before the start date. | Correct the dates. |
+| Many **Something went wrong: The first argument to the GroupBy function cannot be blank.** messages | A problem in version 1.0.0.1. It appears when the app opens, before you select **Load**, and can also appear when a load fails. | Update to version 1.0.0.2. See [Update or remove the app](#update-or-remove-the-app). |
 | **Something went wrong:** followed by a message | An unexpected error. | Select **Load** again. If it continues, share the message with whoever supports the app. |
 
 ## Known limitations
@@ -203,7 +204,7 @@ Point to a message in the app to see its technical details.
 
 ## Update or remove the app
 
-**Update:** import the new version of the same solution type. For a managed solution, select **Upgrade** when asked.
+**Update:** import the new version of the same solution type. For a managed solution, select **Upgrade** when asked. Users might need to allow the connections again the first time they open the updated app.
 
 **Remove:** in **Solutions**, select **Flow Request Usage**, then **Delete**. Deleting the managed solution removes the app. Each user can remove their own connections under **Connections** in Power Apps.
 
@@ -211,6 +212,7 @@ Point to a message in the app to see its technical details.
 
 | Version | Date | Changes |
 |---|---|---|
+| 1.0.0.2 | December 2026 | Fixes the repeated **The first argument to the GroupBy function cannot be blank** messages that appeared when the app opened or a load failed. If the same error happens again within a few seconds, the app shows it only once. |
 | 1.0.0.1 | November 2026 | First release |
 
 ## Learn more
