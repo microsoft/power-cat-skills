@@ -12,6 +12,7 @@ Power Platform Migration Factory is the public home for migration-focused Power 
 | [migrate-to-dataverse](migrate-to-dataverse/SKILL.md) | Replace SharePoint list data sources with Dataverse table equivalents. |
 | [powercat-nintex-form-to-canvas](powercat-nintex-form-to-canvas/SKILL.md) | Inventory and verify Nintex form exports, then hand off an approved migration prompt to Canvas App generation. |
 | [powercat-nintex-workflow-to-power-automate](powercat-nintex-workflow-to-power-automate/SKILL.md) | Inventory and verify Nintex workflow exports, then build a validated Power Automate flow with FlowAgent and `/build-flow`. |
+| [powercat-DFFS-form-to-canvas](/powercat-dffs-form-to-canvas/SKILL.md) | Migrate Customized DFFS forms to Canvas App
 
 ## Nintex form migration
 
