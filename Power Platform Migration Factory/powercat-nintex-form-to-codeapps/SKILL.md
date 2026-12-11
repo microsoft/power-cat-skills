@@ -1,7 +1,7 @@
 ---
 name: powercat-nintex-form-to-codeapps
-version :1.0.0
-description:
+version: "1.0.0"
+description: >-
   Analyze, convert, and migrate one or multiple related Nintex Forms
   for SharePoint into Microsoft Power Apps Code Apps using React,
   TypeScript, existing SharePoint lists, generated connectors, and
