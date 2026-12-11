@@ -1,5 +1,6 @@
 ---
-name: nintex-to-codeapps
+name: powercat-nintex-form-to-codeapps
+version :1.0.0
 description:
   Analyze, convert, and migrate one or multiple related Nintex Forms
   for SharePoint into Microsoft Power Apps Code Apps using React,
@@ -17,7 +18,6 @@ description:
 
 # Nintex to Power Apps Code Apps Migration
 
-**Version:** 2.0.9  
 **Target:** Copilot host exposing Microsoft's `code-apps-preview` plugin skills  
 **Application Platform:** Microsoft Power Apps Code Apps  
 **Implementation:** React + TypeScript  
