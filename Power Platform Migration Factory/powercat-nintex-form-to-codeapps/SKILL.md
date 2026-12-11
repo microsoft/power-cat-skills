@@ -14,6 +14,8 @@ description: >-
   and associated Nintex workflow assessment. Migration requests cover every
   form in the approved source scope by default and reuse its existing
   SharePoint list bindings.
+user-invocable: true
+allowed-tools: Read, Write, Edit, Bash, Glob, Grep, PowerShell, Agent, TaskCreate, TaskUpdate, TaskList, Skill, EnterPlanMode, ExitPlanMode
 ---
 
 # Nintex to Power Apps Code Apps Migration
