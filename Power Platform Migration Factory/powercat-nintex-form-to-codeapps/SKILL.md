@@ -2,18 +2,7 @@
 name: powercat-nintex-form-to-codeapps
 version: "1.0.0"
 description: >-
-  Analyze, convert, and migrate one or multiple related Nintex Forms
-  for SharePoint into Microsoft Power Apps Code Apps using React,
-  TypeScript, existing SharePoint lists, generated connectors, and
-  Power Automate when required.
-  USE WHEN migrating Nintex NFP/XML exports, SharePoint Online
-  responsive JSON, Nintex Automation Cloud forms, business rules,
-  custom controls, REST/SOAP integrations, or related forms into
-  Code Apps. Supports UI reconstruction, SharePoint CRUD,
-  mock APIs, multi-form consolidation, automated validation,
-  and associated Nintex workflow assessment. Migration requests cover every
-  form in the approved source scope by default and reuse its existing
-  SharePoint list bindings.
+  "Migrate one or multiple Nintex Forms (SharePoint 2010-2019 NFP/XML, Nintex Forms for Office 365, SharePoint Online Responsive Designer JSON, and Nintex Automation Cloud exports) into Microsoft Power Apps Code Apps using React and TypeScript. Use when the user asks to migrate, convert, rebuild, modernize, or replace Nintex forms with standalone Power Apps Code Apps. Supports form inventory, business-rule conversion, UI reconstruction, existing SharePoint list bindings, SharePoint CRUD, REST/SOAP integrations, custom connectors, Power Automate integration, multi-form consolidation, and automated validation. Preserves existing SharePoint data and requires approval before implementation or deployment. Not for complete Nintex workflow migration; use powercat-nintex-workflow-to-power-automate instead."
 user-invocable: true
 allowed-tools: Read, Write, Edit, Bash, Glob, Grep, PowerShell, Agent, TaskCreate, TaskUpdate, TaskList, Skill, EnterPlanMode, ExitPlanMode
 ---
