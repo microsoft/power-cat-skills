@@ -1572,3 +1572,41 @@ Object.assign(INVOCATION_EXAMPLES, {
     "note": "Requires a compatible installed host and plugin. Illustrative skill-name mention, not documented slash syntax. The skill's name (nintex-to-codeapps) differs from its folder. Needs the code-apps plugin, Node.js and npm; reuses the existing SharePoint lists."
   }
 });
+
+// Approved 14 Dec 2026 additions, pinned to power-platform-skills 40123a27 / power-cat-skills 09b82145.
+Object.assign(INVOCATION_EXAMPLES, {
+  "skill-265": {
+    "source": "https://github.com/microsoft/power-platform-skills/tree/main/plugins/power-pages/skills/audit-accessibility",
+    "skillName": "audit-accessibility",
+    "userInvocable": true,
+    "natural": {
+      "text": "Check my site for accessibility issues",
+      "provenance": "Repository example",
+      "url": "https://github.com/microsoft/power-platform-skills/blob/40123a272cc2bff43f6e7593ef04146ef915947b/plugins/power-pages/README.md#L588"
+    },
+    "direct": {
+      "text": "/audit-accessibility",
+      "kind": "slash",
+      "provenance": "Repository example",
+      "url": "https://github.com/microsoft/power-platform-skills/blob/40123a272cc2bff43f6e7593ef04146ef915947b/plugins/power-pages/README.md#L586"
+    },
+    "note": "Requires a compatible installed host and plugin. The repository documents this slash token. Works on a local dev server or a deployed site; it audits and suggests fixes."
+  },
+  "skill-266": {
+    "source": "https://github.com/microsoft/power-cat-skills/tree/main/Power%20Platform%20Migration%20Factory/powercat-dffs-form-to-canvas",
+    "skillName": "dffs-to-canvas",
+    "userInvocable": true,
+    "natural": {
+      "text": "Migrate this DFFS form on my SharePoint list to a Power Apps Canvas app.",
+      "provenance": "Illustrative intent",
+      "url": "https://github.com/microsoft/power-cat-skills/blob/09b8214561bcdc0e27a0ae5e586a311d1bb76c0a/Power%20Platform%20Migration%20Factory/powercat-dffs-form-to-canvas/SKILL.md#L4"
+    },
+    "direct": {
+      "text": "Use dffs-to-canvas to migrate this DFFS form on my SharePoint list to a Power Apps Canvas app.",
+      "kind": "mention",
+      "provenance": "Illustrative intent",
+      "url": "https://github.com/microsoft/power-cat-skills/blob/09b8214561bcdc0e27a0ae5e586a311d1bb76c0a/Power%20Platform%20Migration%20Factory/powercat-dffs-form-to-canvas/SKILL.md#L2"
+    },
+    "note": "Requires a compatible installed host and plugin. Illustrative skill-name mention, not documented slash syntax. The skill's name (dffs-to-canvas) differs from its folder. Keeps the SharePoint list as the data source by default; Dataverse is optional and needs its own approval."
+  }
+});

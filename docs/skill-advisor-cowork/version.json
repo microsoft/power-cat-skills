@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "catalogRefreshedOn": "7 Dec 2026",
-  "itemCount": 245,
-  "contentSha256": "5e565f19e5c0f5fcdf23fcc2f29c138c197c9b1d1d63cc9eddd080a45ca7e44b",
+  "catalogRefreshedOn": "14 Dec 2026",
+  "itemCount": 247,
+  "contentSha256": "db95d70fa9d4f2a74c04b29e5cc8df8e75f3c1640b012f8f8f9e22a75c7677a5",
   "catalog": "catalog.json",
   "plugin": {
     "name": "PP Skills Advisor (Live)",
-    "version": "1.0.1",
-    "file": "power-platform-skills-advisor-live-1.0.1.zip",
-    "sha256": "6086e729c1f84b0858fa1d90e4afa1ca6b366dfd7ff2ad1b4dadff8388f2199c",
+    "version": "1.0.2",
+    "file": "power-platform-skills-advisor-live-1.0.2.zip",
+    "sha256": "259b72ca1e5ec70667e16b47437a63dc519878d48b9e58d652ff204b55abbb55",
     "host": "Microsoft Copilot Cowork",
     "manifestId": "118a86e1-34bd-5028-9810-9da022942f71",
     "mcpServer": "https://pp-skills-advisor-mcp.icypond-f09139f9.uksouth.azurecontainerapps.io/mcp"

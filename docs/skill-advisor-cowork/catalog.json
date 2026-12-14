@@ -1,8 +1,8 @@
 {
  "meta": {
   "schemaVersion": 1,
-  "catalogRefreshedOn": "7 Dec 2026",
-  "itemCount": 245,
+  "catalogRefreshedOn": "14 Dec 2026",
+  "itemCount": 247,
   "personas": [
    "Developer or maker",
    "Architect",
@@ -22,7 +22,7 @@
    "MCP & Tooling"
   ],
   "portal": "https://microsoft.github.io/power-cat-skills/skill-advisor/",
-  "contentSha256": "5e565f19e5c0f5fcdf23fcc2f29c138c197c9b1d1d63cc9eddd080a45ca7e44b"
+  "contentSha256": "db95d70fa9d4f2a74c04b29e5cc8df8e75f3c1640b012f8f8f9e22a75c7677a5"
  },
  "items": [
   {
@@ -7561,7 +7561,7 @@
    "id": "skill-264",
    "name": "nintex-to-codeapps",
    "displayName": "Nintex Form To Code Apps",
-   "description": "Migrate one or more Nintex Forms for SharePoint to a Power Apps Code App on the existing SharePoint lists.",
+   "description": "Migrate Nintex forms (SharePoint, Office 365, Nintex Automation Cloud) to a Power Apps Code App on the existing SharePoint lists.",
    "purpose": "Migrate",
    "tier": "skill",
    "products": [
@@ -7581,12 +7581,74 @@
     "command": "/plugin install Power%20Platform%20Migration%20Factory@power-cat-skills",
     "note": "Then start a new session so the skill is discovered."
    },
-   "examplePrompt": "Use nintex-to-codeapps: Migrate one or more Nintex Forms for SharePoint to a Power Apps Code App on the existing SharePoint lists.",
+   "examplePrompt": "Use nintex-to-codeapps: Migrate Nintex forms (SharePoint, Office 365, Nintex Automation Cloud) to a Power Apps Code App on the existing SharePoint lists.",
    "prerequisites": [],
    "access": null,
    "source": "https://github.com/microsoft/power-cat-skills/tree/main/Power%20Platform%20Migration%20Factory/powercat-nintex-form-to-codeapps",
    "verified": "30 Nov 2026",
    "portalUrl": "https://microsoft.github.io/power-cat-skills/skill-advisor/#skill--skill-264"
+  },
+  {
+   "id": "skill-265",
+   "name": "audit-accessibility",
+   "displayName": "Audit Accessibility",
+   "description": "Audit a running or deployed Power Pages site for WCAG 2.2 accessibility issues and fixes.",
+   "purpose": "Review",
+   "tier": "skill",
+   "products": [
+    "Power Pages"
+   ],
+   "personas": [
+    "QA lead",
+    "Admin"
+   ],
+   "status": "Generally available",
+   "maturity": "GA",
+   "publisher": "Microsoft",
+   "license": "MIT licensed",
+   "marketplace": "Power Platform Skills",
+   "whereItRuns": "Agent Skill: runs in a coding-agent host that has the plugin installed (for example GitHub Copilot CLI). This Cowork plugin recommends it; it does not run it.",
+   "install": {
+    "command": "/plugin install power-pages@power-platform-skills",
+    "note": "Then start a new session so the skill is discovered."
+   },
+   "examplePrompt": "Use audit-accessibility: Audit a running or deployed Power Pages site for WCAG 2.2 accessibility issues and fixes.",
+   "prerequisites": [],
+   "access": null,
+   "source": "https://github.com/microsoft/power-platform-skills/tree/main/plugins/power-pages/skills/audit-accessibility",
+   "verified": "14 Dec 2026",
+   "portalUrl": "https://microsoft.github.io/power-cat-skills/skill-advisor/#skill--skill-265"
+  },
+  {
+   "id": "skill-266",
+   "name": "dffs-to-canvas",
+   "displayName": "DFFS Form To Canvas",
+   "description": "Migrate a SharePoint list form customized with DFFS to a Power Apps Canvas app.",
+   "purpose": "Migrate",
+   "tier": "skill",
+   "products": [
+    "Modernization",
+    "Power CAT"
+   ],
+   "personas": [
+    "Developer or maker"
+   ],
+   "status": "Release status not established",
+   "maturity": "Unspecified",
+   "publisher": "Microsoft",
+   "license": "MIT licensed",
+   "marketplace": "Power CAT Skills",
+   "whereItRuns": "Agent Skill: runs in a coding-agent host that has the plugin installed (for example GitHub Copilot CLI). This Cowork plugin recommends it; it does not run it.",
+   "install": {
+    "command": "/plugin install Power%20Platform%20Migration%20Factory@power-cat-skills",
+    "note": "Then start a new session so the skill is discovered."
+   },
+   "examplePrompt": "Use dffs-to-canvas: Migrate a SharePoint list form customized with DFFS to a Power Apps Canvas app.",
+   "prerequisites": [],
+   "access": null,
+   "source": "https://github.com/microsoft/power-cat-skills/tree/main/Power%20Platform%20Migration%20Factory/powercat-dffs-form-to-canvas",
+   "verified": "14 Dec 2026",
+   "portalUrl": "https://microsoft.github.io/power-cat-skills/skill-advisor/#skill--skill-266"
   }
  ],
  "mcpServers": [
