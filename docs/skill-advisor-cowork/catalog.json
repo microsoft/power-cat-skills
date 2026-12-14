@@ -22,7 +22,7 @@
    "MCP & Tooling"
   ],
   "portal": "https://microsoft.github.io/power-cat-skills/skill-advisor/",
-  "contentSha256": "db95d70fa9d4f2a74c04b29e5cc8df8e75f3c1640b012f8f8f9e22a75c7677a5"
+  "contentSha256": "c7b35089015ab1543f79626573bb55560b13c263755d8f3cdf72e5ec24d8e97b"
  },
  "items": [
   {
@@ -68,8 +68,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -708,8 +708,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -920,7 +920,7 @@
     "QA lead"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -950,7 +950,7 @@
     "QA lead"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -980,7 +980,7 @@
     "QA lead"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -1070,8 +1070,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -1226,8 +1226,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -1410,8 +1410,8 @@
    "personas": [
     "Admin"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -1563,8 +1563,8 @@
    "personas": [
     "Architect"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -1992,8 +1992,8 @@
     "Developer or maker",
     "Architect"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -2758,7 +2758,7 @@
     "Developer or maker"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -2788,7 +2788,7 @@
     "Architect"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Agent Skills",
@@ -2910,8 +2910,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -3313,8 +3313,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -3760,8 +3760,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -3852,8 +3852,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Part of the mcp-apps plugin v1.2.0. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Plugin v1.2.0",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -3882,8 +3882,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -3913,8 +3913,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Built by Microsoft Power CAT. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Power CAT accelerator",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power CAT Skills",
@@ -3944,7 +3944,7 @@
     "Admin"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -3974,7 +3974,7 @@
     "Developer or maker"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -4004,7 +4004,7 @@
     "Developer or maker"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -4034,7 +4034,7 @@
     "Developer or maker"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -4064,7 +4064,7 @@
     "Developer or maker"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -4094,7 +4094,7 @@
     "Admin"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -4124,7 +4124,7 @@
     "Developer or maker"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -4154,7 +4154,7 @@
     "Admin"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -4435,8 +4435,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Built by Microsoft Power CAT. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Power CAT accelerator",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power CAT Skills",
@@ -4496,8 +4496,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Built by Microsoft Power CAT. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Power CAT accelerator",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power CAT Skills",
@@ -4526,8 +4526,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Built by Microsoft Power CAT. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Power CAT accelerator",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power CAT Skills",
@@ -4557,8 +4557,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Built by Microsoft Power CAT. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Power CAT accelerator",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power CAT Skills",
@@ -5258,8 +5258,8 @@
     "Developer or maker",
     "Architect"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5288,8 +5288,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5318,8 +5318,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5351,8 +5351,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5381,8 +5381,8 @@
    "personas": [
     "Admin"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5411,8 +5411,8 @@
    "personas": [
     "Admin"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5444,8 +5444,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5474,8 +5474,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5504,8 +5504,8 @@
    "personas": [
     "Admin"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5534,8 +5534,8 @@
    "personas": [
     "Admin"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5564,8 +5564,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5594,8 +5594,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5624,8 +5624,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5654,8 +5654,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5684,8 +5684,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5714,8 +5714,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5744,8 +5744,8 @@
    "personas": [
     "Admin"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5774,8 +5774,8 @@
    "personas": [
     "Admin"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5804,8 +5804,8 @@
    "personas": [
     "Admin"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5834,8 +5834,8 @@
    "personas": [
     "Admin"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5864,8 +5864,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5895,8 +5895,8 @@
     "Developer or maker",
     "Architect"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5926,8 +5926,8 @@
     "Developer or maker",
     "Architect"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5957,8 +5957,8 @@
     "Developer or maker",
     "Architect"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -5987,8 +5987,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -6200,8 +6200,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Helper skill in the model-apps plugin v2.30.0. The source doesn't publish a separate release status for it.",
+   "maturity": "Plugin helper",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -6230,8 +6230,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Helper skill in the model-apps plugin v2.30.0. The source doesn't publish a separate release status for it.",
+   "maturity": "Plugin helper",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -6320,8 +6320,8 @@
    "personas": [
     "Admin"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Part of the Process Intelligence plugin v0.7.0. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Plugin v0.7.0",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -6350,8 +6350,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Part of the Process Intelligence plugin v0.7.0. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Plugin v0.7.0",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -6381,8 +6381,8 @@
     "Developer or maker",
     "QA lead"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Part of the Process Intelligence plugin v0.7.0. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Plugin v0.7.0",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -6411,8 +6411,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Part of the Process Intelligence plugin v0.7.0. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Plugin v0.7.0",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -6441,8 +6441,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Part of the Process Intelligence plugin v0.7.0. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Plugin v0.7.0",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -6471,8 +6471,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Part of the Process Intelligence plugin v0.7.0. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Plugin v0.7.0",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -6501,8 +6501,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Part of the Process Intelligence plugin v0.7.0. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Plugin v0.7.0",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -6531,8 +6531,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Part of the Process Intelligence plugin v0.7.0. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Plugin v0.7.0",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -6561,8 +6561,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Part of the Process Intelligence plugin v0.7.0. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Plugin v0.7.0",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -6591,8 +6591,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Part of the Process Intelligence plugin v0.7.0. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Plugin v0.7.0",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -7326,7 +7326,7 @@
     "Developer or maker"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -7356,7 +7356,7 @@
     "Admin"
    ],
    "status": "Experimental",
-   "maturity": "Preview",
+   "maturity": "Experimental",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Copilot Studio Plugin",
@@ -7386,8 +7386,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Built by Microsoft Power CAT. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Power CAT accelerator",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power CAT Skills",
@@ -7418,8 +7418,8 @@
     "QA lead",
     "Architect"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -7449,8 +7449,8 @@
     "Developer or maker",
     "QA lead"
    ],
-   "status": "Private Preview",
-   "maturity": "Preview",
+   "status": "Private Preview: needs preview access in your tenant. The source says not to use it in production.",
+   "maturity": "Private preview",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power Platform Skills",
@@ -7510,8 +7510,8 @@
    "personas": [
     "QA lead"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Built by Microsoft Power CAT. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Power CAT accelerator",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power CAT Skills",
@@ -7540,8 +7540,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Built by Microsoft Power CAT. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Power CAT accelerator",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power CAT Skills",
@@ -7571,8 +7571,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Built by Microsoft Power CAT. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Power CAT accelerator",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power CAT Skills",
@@ -7633,8 +7633,8 @@
    "personas": [
     "Developer or maker"
    ],
-   "status": "Release status not established",
-   "maturity": "Unspecified",
+   "status": "Built by Microsoft Power CAT. The source doesn't publish a release status, so test it before production use.",
+   "maturity": "Power CAT accelerator",
    "publisher": "Microsoft",
    "license": "MIT licensed",
    "marketplace": "Power CAT Skills",
